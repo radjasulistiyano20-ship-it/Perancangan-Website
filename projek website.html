@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Wisata Wonosobo</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+        }
+
+        .header{
+            background:#ff7f50;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        .navbar{
+            background:white;
+            padding:20px;
+            text-align:center;
+            border-bottom:2px solid #ddd;
+        }
+
+        .navbar a{
+            margin:0 20px;
+            text-decoration:none;
+            color:#666;
+            font-size:18px;
+            font-weight:bold;
+            cursor:pointer;
+        }
+
+        .navbar a:hover{
+            color:#ff7f50;
+        }
+
+        .content{
+            width:90%;
+            margin:30px auto;
+            background:white;
+            padding:30px;
+            min-height:500px;
+            text-align:center;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.2);
+        }
+
+        .content img{
+            width:500px;
+            height:300px;
+            margin:10px;
+            border-radius:10px;
+        }
+
+        h1{
+            margin-bottom:20px;
+            color:#333;
+        }
+
+        p{
+            font-size:18px;
+            margin:10px 0;
+        }
+
+        iframe{
+            border:none;
+            border-radius:10px;
+        }
+		form{
+           width:400px;
+           margin:20px auto;
+           text-align:left;
+        }
+
+        form input,
+        form textarea{
+           width:100%;
+           padding:8px;
+           margin-top:5px;
+           border:1px solid #ccc;
+           border-radius:5px;
+        }
+
+        form input[type="submit"],
+        form input[type="reset"]{
+           width:auto;
+           padding:10px 20px;
+           margin-top:10px;
+           cursor:pointer;
+        }
+
+        table{
+           width:100%;
+           border-collapse:collapse;
+           margin-top:20px;
+        }
+
+        table th{
+           background:#ff7f50;
+           color:white;
+        }
+
+        table th,
+        table td{
+           border:1px solid #ccc;
+           padding:12px;
+           text-align:center;
+        }
+
+        table tr:nth-child(even){
+           background:#f2f2f2;
+        }
+
+        table tr:hover{
+           background:#ffe4d6;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>WISATA WONOSOBO</h1>
+        <p>Website Pariwisata Daerah Wonosobo</p>
+    </div>
+
+    <div class="navbar">
+        <a onclick="beranda()">BERANDA</a>
+        <a onclick="destinasi()">DESTINASI WISATA</a>
+        <a onclick="galeri()">GALERI</a>
+        <a onclick="peta()">PETA LOKASI</a>
+        <a onclick="kontak()">KONTAK</a>
+    </div>
+
+    <div class="content" id="isi">
+
+        <h1>BERANDA</h1>
+
+        <p>
+            Selamat datang di Website Pariwisata Wonosobo. Kabupaten Wonosobo merupakan salah satu daerah wisata unggulan di Jawa Tengah yang terkenal dengan keindahan alam pegunungan, udara yang sejuk, serta berbagai destinasi wisata yang menarik untuk dikunjungi.
+        </p>
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0cGzmPe3PKAh6CNKtuP5SaNNPpF_D2HO6cbpZu1r9i_JZsglAZ-kHV-E&s=10">
+
+    </div>
+
+    <script>
+
+        function beranda(){
+            document.getElementById("isi").innerHTML = `
+                <h1>BERANDA</h1>
+
+                <p>
+                    Selamat datang di Website Pariwisata Wonosobo. Kabupaten Wonosobo merupakan salah satu daerah wisata unggulan di Jawa Tengah yang terkenal dengan keindahan alam pegunungan, udara yang sejuk, serta berbagai destinasi wisata yang menarik untuk dikunjungi.
+                </p>
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0cGzmPe3PKAh6CNKtuP5SaNNPpF_D2HO6cbpZu1r9i_JZsglAZ-kHV-E&s=10">
+            `;
+        }
+
+        function destinasi(){
+            document.getElementById("isi").innerHTML = `
+                 <h1>DESTINASI WISATA WONOSOBO</h1>
+
+                 <table border="1" cellspacing="0" cellpadding="10" width="100%">
+            <tr style="background:#ff7f50; color:white;">
+                <th>No</th>
+                <th>Nama Wisata</th>
+                <th>Lokasi</th>
+                <th>Deskripsi</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>
+				   <a href="https://maps.app.goo.gl/wpKs2FCE6HuAReaS9"
+				      target="_blank">
+					  Gunung Prau
+				   </a>
+			    </td>
+                <td>Kejajar</td>
+                <td>Gunung favorit pendaki dengan pemandangan sunrise dan lautan awan yang indah.</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>
+				   <a href="https://maps.app.goo.gl/Wu5A3KhdN5y2U8Bw8"
+				      target="_blank">
+					  Dataran Tinggi Dieng
+				   </a>
+				</td>
+                <td>Dieng</td>
+                <td>Objek wisata terkenal yang memiliki Telaga Warna, Kawah Sikidang, dan Candi Arjuna.</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>
+				   <a href="https://maps.app.goo.gl/ywpmtfgqkUMHZKn5A"
+				      target="_blank">
+					  Bukit Sikunir
+				   </a>
+				</td>
+                <td>Sembungan</td>
+                <td>Tempat terbaik menikmati Golden Sunrise dengan panorama pegunungan.</td>
+            </tr>
+
+            <tr>
+                <td>4</td>
+                <td>
+				   <a href="https://maps.app.goo.gl/Yp8rWaV5mdiimJbZ6"
+				      target="_blank">
+					  Telaga Menjer
+				   </a> 	  
+				</td>
+                <td>Garung</td>
+                <td>Danau alami yang menawarkan pemandangan pegunungan dan wahana perahu.</td>
+            </tr>
+
+            <tr>
+                <td>5</td>
+                <td>
+				   <a href="https://maps.app.goo.gl/vjA4MFpmgzG2Yuvb6"
+				      target="_blank">
+					  Lubang Sewu Erorejo
+				   </a>  
+				</td>
+                <td>Wadaslintang</td>
+                <td>Wisata batuan unik di tepi Waduk Wadaslintang dengan pemandangan yang indah.</td>
+            </tr>
+        </table>
+    `        ;
+        }
+
+        function galeri(){
+            document.getElementById("isi").innerHTML = `
+                <h1>GALERI WISATA WONOSOBO</h1>
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqn7-E_lNIof-Pt1TONp1kki8jpQSKoBJt4g&s" alt="Gunung Prau" width="300">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRk1cuaf4TIVlQlbdPXcbSV0OdWcBfAy1MmTdKQSqe3A&s=10" alt="Dataran Tinggi Dieng" width="300">
+
+                <img src="https://ik.imagekit.io/tvlk/blog/2024/08/shutterstock_2054600033.jpg?tr=q-70,c-at_max,w-1000,h-600" alt="Bukit Sikunir" width="300">
+            `;
+        }
+
+        function peta(){
+            document.getElementById("isi").innerHTML = `
+                <h1>PETA LOKASI WISATA WONOSOBO</h1>
+
+                <iframe
+                src="https://maps.google.com/maps?q=Dieng%20Wonosobo&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                width="800"
+                height="400">
+                </iframe>
+            `;
+        }
+
+        function kontak(){
+            document.getElementById("isi").innerHTML = `
+                <h1>KONTAK</h1>
+
+                <p>Email : info@wisatawonosobo.com</p>
+                <p>Telepon : (0286) 321234</p>
+                <p>Alamat : Wonosobo, Jawa Tengah</p>
+                 <h3>Jam Operasional</h3>
+        <p>Senin - Minggu : 08.00 - 17.00 WIB</p>
+		     <hr>
+			 
+			 <h2>Form Pengunjung</h2>
+			 
+	    <form>
+            <label>Nama Lengkap</label><br>
+            <input type="text"><br><br>
+
+            <label>Email</label><br>
+            <input type="email"><br><br>
+
+            <label>No. Telepon</label><br>
+            <input type="tel"><br><br>
+
+            <label>Pesan</label><br>
+            <textarea rows="5" cols="40"></textarea><br><br>
+
+            <input type="submit" value="Kirim">
+            <input type="reset" value="Reset">
+        </form>
+            `;
+        }
+
+    </script>
+
+</body>
+</html>
